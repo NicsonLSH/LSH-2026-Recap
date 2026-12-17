@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LSH 2026 Year in Review · Website, SEO & Automation</title>
+<meta name="description" content="Legal Support Help 2026 milestone recap: website rebuild, SEO growth, cost savings and automations.">
+<style>
+  :root{
+    --navy:#0f2342; --navy-2:#1a3560; --ink:#1c2430; --muted:#5d6b7e;
+    --line:#e3e8ef; --bg:#f6f8fb; --card:#ffffff; --gold:#c9972b; --gold-soft:#fbf3e2;
+    --green:#1f8a5b; --green-soft:#e6f4ed; --blue-soft:#e8eef8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  a{color:var(--navy-2)}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* Nav */
+  nav{position:sticky;top:0;z-index:10;background:rgba(15,35,66,.97);backdrop-filter:blur(6px)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:56px;overflow-x:auto}
+  nav .brand{color:#fff;font-weight:700;letter-spacing:.3px;white-space:nowrap}
+  nav .brand span{color:var(--gold)}
+  nav a{color:#c9d4e5;text-decoration:none;font-size:14px;white-space:nowrap}
+  nav a:hover{color:#fff}
+
+  /* Hero */
+  header{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff;padding:72px 0 96px}
+  .eyebrow{display:inline-block;background:rgba(201,151,43,.18);color:#f2cf86;border:1px solid rgba(201,151,43,.45);padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.4px}
+  header h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:18px 0 14px}
+  header p{font-size:18px;color:#c9d4e5;max-width:720px;margin:0}
+
+  /* KPIs */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-56px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 8px 24px rgba(15,35,66,.08)}
+  .kpi .v{font-size:32px;font-weight:800;color:var(--navy);line-height:1.1}
+  .kpi .l{font-size:14px;color:var(--muted);margin-top:6px}
+  .kpi .s{font-size:12px;color:var(--green);font-weight:600;margin-top:8px}
+
+  section{padding:64px 0 8px}
+  h2{font-size:28px;margin:0 0 6px;color:var(--navy)}
+  .lead{color:var(--muted);margin:0 0 28px;max-width:760px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+  /* Savings */
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:600}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+  tr.total td{font-weight:800;color:var(--green);border-bottom:none;background:var(--green-soft)}
+  .note{font-size:13px;color:var(--muted);margin-top:12px}
+
+  /* Chart */
+  .chart{width:100%;height:auto;display:block}
+  .chart text{font-family:inherit}
+  .legend{display:flex;gap:18px;font-size:13px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+  .dot{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+
+  /* Milestone list */
+  .steps{list-style:none;margin:0;padding:0}
+  .steps li{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+  .steps li:last-child{border-bottom:none}
+  .steps b{font-size:20px;color:var(--navy)}
+  .gap{font-size:12px;color:var(--muted);background:var(--bg);border-radius:999px;padding:2px 10px}
+
+  /* Pills / owners */
+  .pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+  .p-nicson{background:var(--gold-soft);color:#8a6414}
+  .p-amakro{background:var(--blue-soft);color:var(--navy-2)}
+  .card h3{margin:10px 0 8px;font-size:18px;color:var(--navy)}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  .icon{width:40px;height:40px;border-radius:10px;background:var(--gold-soft);display:flex;align-items:center;justify-content:center;font-size:20px}
+
+  /* Timeline */
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+  .filters button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer}
+  .filters button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  .timeline{position:relative;margin-left:8px}
+  .timeline:before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .month{position:relative;padding:0 0 26px 30px}
+  .month:before{content:"";position:absolute;left:-6px;top:4px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+  .month.launch:before{background:var(--gold)}
+  .month h4{margin:0 0 4px;font-size:17px;color:var(--navy)}
+  .month h4 small{font-weight:500;color:var(--muted);font-size:13px;margin-left:8px}
+  .month .theme{font-size:13px;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+  .month ul{margin:0;padding-left:18px;color:#3b4757;font-size:15px}
+  .month li{margin:3px 0}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:5px;margin-left:6px;vertical-align:1px}
+  .t-launch{background:var(--green-soft);color:var(--green)}
+  .t-security{background:#fdecec;color:#b23b3b}
+  .t-seo{background:var(--blue-soft);color:var(--navy-2)}
+  .t-savings{background:var(--gold-soft);color:#8a6414}
+  .t-auto{background:#efe9fb;color:#5b3fa8}
+  .hidden{display:none}
+
+  .chapter{padding:72px 0 8px}
+  .chapter .num{font-size:13px;font-weight:800;letter-spacing:1px;color:var(--gold)}
+  .chapter h2.ch{font-size:clamp(30px,4vw,40px);margin:4px 0 6px;color:var(--navy)}
+  .chapter p{color:var(--muted);margin:0;max-width:760px;font-size:17px}
+  .chapter + .wrap .kpis{margin-top:24px}
+  .subnav{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+  .subnav a{font-size:14px;font-weight:600;text-decoration:none;color:var(--navy);background:#fff;border:1px solid var(--line);padding:7px 14px;border-radius:999px}
+  .subnav a:hover{border-color:var(--gold);color:#8a6414;background:var(--gold-soft)}
+  section,.chapter{scroll-margin-top:64px}
+  .migrate{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center}
+  .sys{border-radius:16px;padding:26px;display:flex;gap:18px;align-items:center}
+  .sys.old{background:#eef1f5;border:1px dashed #c3ccd8;color:#6b778a}
+  .sys.new{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;box-shadow:0 12px 30px rgba(15,35,66,.25)}
+  .sys .ph{width:60px;height:60px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+  .sys.old .ph{background:#dfe4eb}
+  .sys.new .ph{background:rgba(255,255,255,.12)}
+  .sys .nm{font-size:24px;font-weight:800;line-height:1.1}
+  .sys.old .nm{text-decoration:line-through;text-decoration-thickness:2px}
+  .sys .st{font-size:13px;margin-top:4px}
+  .sys.new .st{color:#f2cf86}
+  .arrow{display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--gold);font-size:12px;font-weight:700;letter-spacing:.5px}
+  .stepper{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:8px;counter-reset:st}
+  .stp{position:relative;padding:44px 16px 0 0}
+  .stp:before{content:"";position:absolute;top:13px;left:0;right:0;height:3px;background:var(--gold)}
+  .stp:last-child:before{right:auto;width:28px}
+  .stp .b{position:absolute;top:0;left:0;width:29px;height:29px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px var(--bg)}
+  .stp .m{font-size:12px;font-weight:800;letter-spacing:.6px;color:var(--gold);text-transform:uppercase}
+  .stp h4{margin:4px 0 6px;font-size:17px;color:var(--navy)}
+  .stp p{margin:0;font-size:14px;color:var(--muted)}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  @media (max-width:860px){.migrate{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}.stepper,.grid4{grid-template-columns:1fr 1fr;row-gap:28px}}
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+  .fstep{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;position:relative}
+  .fstep .n{width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .fstep h4{margin:12px 0 4px;color:var(--navy);font-size:16px}
+  .fstep p{margin:0;font-size:14px;color:var(--muted)}
+  .fstep:not(:last-child):after{content:"›";position:absolute;right:-11px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:22px;font-weight:800}
+  .people{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .av{display:flex;align-items:center;gap:8px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px;font-size:14px;font-weight:600;color:var(--navy)}
+  .av i{width:28px;height:28px;border-radius:50%;background:var(--gold);color:#fff;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:13px}
+  .linkcard{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;border-radius:16px;padding:24px 28px;box-shadow:0 12px 30px rgba(15,35,66,.2)}
+  .linkcard .u{font-size:20px;font-weight:800}
+  .linkcard .d{color:#c9d4e5;font-size:14px;margin-top:4px}
+  .linkcard a{background:var(--gold);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;font-size:14px}
+  @media (max-width:860px){.flow{grid-template-columns:1fr 1fr}.fstep:after{display:none}}
+  .divider{height:1px;background:var(--line);margin:72px 0 0}
+  .menu-mock{display:inline-block;margin-top:14px;border:1px solid var(--line);border-radius:8px;font-size:13px;overflow:hidden;background:#fff}
+  .menu-mock div{padding:7px 14px;border-top:1px solid var(--line)}
+  .menu-mock div:first-child{border-top:none;background:var(--bg);font-weight:700;color:var(--navy)}
+  .grid3.k3 .kpi{margin:0}
+  footer{margin-top:64px;padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+
+  @media (max-width:860px){
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .grid2,.grid3{grid-template-columns:1fr}
+  }
+  @media print{nav,.filters{display:none} header{padding:32px 0 70px} section{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">LSH <span>2026</span></div>
+    <a href="#website">Website</a>
+    <a href="#emails">LSH Emails</a>
+    <a href="#zoom">Zoom Phone</a>
+    <a href="#hr">HR Calendar</a>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">YEAR IN REVIEW · JAN – DEC 2026</span>
+    <h1>LSH 2026 Milestones</h1>
+    <p>What we built and shipped this year: a rebuilt legalsupporthelp.com with lower tool costs and doubled Google Search impact, automated, compliant email signatures across LSH, a full phone move from Line2 to Zoom, and self-serve HR interview booking.</p>
+  </div>
+</header>
+
+<div class="chapter" id="website">
+  <div class="wrap">
+    <div class="num">01</div>
+    <h2 class="ch">Website</h2>
+    <p>Rebuilding legalsupporthelp.com: a full redesign, 22 new service pages, tighter security, live data automations, lower tool costs, and Google Search impact that doubled.</p>
+    <div class="subnav">
+      <a href="#savings">Cost Savings</a>
+      <a href="#seo">SEO Growth</a>
+      <a href="#automations">Automations</a>
+      <a href="#timeline">Month by Month</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kpis">
+    <div class="kpi">
+      <div class="v">$4,253</div>
+      <div class="l">Net yearly savings on tools</div>
+      <div class="s">Ahrefs off · ClickFunnels → ActiveCampaign · Yoast → RankMath</div>
+    </div>
+    <div class="kpi">
+      <div class="v">2×</div>
+      <div class="l">Google Search impact, 200 → 400</div>
+      <div class="s">4 new milestones in 2026</div>
+    </div>
+    <div class="kpi">
+      <div class="v">22</div>
+      <div class="l">New service pages launched</div>
+      <div class="s">8 practice areas + 14 business operations</div>
+    </div>
+    <div class="kpi">
+      <div class="v">3</div>
+      <div class="l">Live data automations</div>
+      <div class="s">VA stories · VA profiles · testimonials</div>
+    </div>
+  </div>
+</div>
+
+<!-- SAVINGS -->
+<section id="savings">
+  <div class="wrap">
+    <h2>Cost savings</h2>
+    <p class="lead">We reviewed every paid tool behind the site and cut what we no longer needed. Lead forms moved from ClickFunnels into ActiveCampaign, Ahrefs was turned off, and Yoast was replaced by RankMath, which Amakro includes at no cost.</p>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Change</th><th class="num">Before</th><th class="num">After</th><th class="num">Saved per year</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Ahrefs.com turned off</td><td class="num">$99 / mo</td><td class="num">$0</td><td class="num">$1,188</td></tr>
+          <tr><td>ClickFunnels replaced by ActiveCampaign</td><td class="num">$297 / mo</td><td class="num">$588 / yr</td><td class="num">$2,976</td></tr>
+          <tr><td>Yoast replaced by RankMath (included by Amakro)</td><td class="num">$89.10 / yr</td><td class="num">$0</td><td class="num">$89.10</td></tr>
+          <tr class="total"><td>Total net savings</td><td class="num">$4,841.10 / yr</td><td class="num">$588 / yr</td><td class="num">$4,253.10 / yr</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Yearly figures are monthly price × 12. ClickFunnels: $3,564 per year before, minus $588 per year for ActiveCampaign. Yoast ($89.10) was dropped in February; RankMath comes free through Amakro.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SEO -->
+<section id="seo">
+  <div class="wrap">
+    <h2>SEO growth</h2>
+    <p class="lead">Google Search impact milestones are counted over a rolling 28-day window. Our last milestone before this year was 200, on Jun 12, 2024. In 2026 we passed four more, and the last two came just 20 days apart.</p>
+    <div class="grid2">
+      <div class="card">
+        <svg class="chart" viewBox="0 0 520 300" role="img" aria-label="Google Search impact milestones: 200 in June 2024, 250 May 2026, 300 June 2026, 350 November 2026, 400 November 2026">
+          <!-- gridlines -->
+          <g stroke="#e3e8ef" stroke-width="1">
+            <line x1="50" y1="250" x2="505" y2="250"/>
+            <line x1="50" y1="200" x2="505" y2="200"/>
+            <line x1="50" y1="150" x2="505" y2="150"/>
+            <line x1="50" y1="100" x2="505" y2="100"/>
+            <line x1="50" y1="50"  x2="505" y2="50"/>
+          </g>
+          <g fill="#5d6b7e" font-size="11" text-anchor="end">
+            <text x="42" y="254">0</text><text x="42" y="204">100</text><text x="42" y="154">200</text><text x="42" y="104">300</text><text x="42" y="54">400</text>
+          </g>
+          <!-- bars: scale 0.5px per unit; base y=250 -->
+          <g>
+            <rect x="70"  y="150" width="56" height="100" rx="6" fill="#b8c4d6"/>
+            <rect x="160" y="125" width="56" height="125" rx="6" fill="#c9972b"/>
+            <rect x="250" y="100" width="56" height="150" rx="6" fill="#c9972b"/>
+            <rect x="340" y="75"  width="56" height="175" rx="6" fill="#c9972b"/>
+            <rect x="430" y="50"  width="56" height="200" rx="6" fill="#0f2342"/>
+          </g>
+          <g font-size="13" font-weight="700" text-anchor="middle" fill="#0f2342">
+            <text x="98"  y="142">200</text><text x="188" y="117">250</text><text x="278" y="92">300</text><text x="368" y="67">350</text><text x="458" y="42">400</text>
+          </g>
+          <g font-size="11" text-anchor="middle" fill="#5d6b7e">
+            <text x="98"  y="268">Jun 12</text><text x="98"  y="282">2024</text>
+            <text x="188" y="268">May 23</text><text x="188" y="282">2026</text>
+            <text x="278" y="268">Jun 22</text><text x="278" y="282">2026</text>
+            <text x="368" y="268">Nov 4</text><text x="368" y="282">2026</text>
+            <text x="458" y="268">Nov 24</text><text x="458" y="282">2026</text>
+          </g>
+        </svg>
+        <div class="legend">
+          <span><i class="dot" style="background:#b8c4d6"></i>Before 2026</span>
+          <span><i class="dot" style="background:#c9972b"></i>2026 milestone</span>
+          <span><i class="dot" style="background:#0f2342"></i>Latest</span>
+        </div>
+      </div>
+      <div class="card">
+        <ul class="steps">
+          <li><div><b>200</b><br><small>Jun 12, 2024 · baseline</small></div><span class="gap">before this year</span></li>
+          <li><div><b>250</b><br><small>May 23, 2026</small></div><span class="gap">~23 months later</span></li>
+          <li><div><b>300</b><br><small>Jun 22, 2026</small></div><span class="gap">30 days later</span></li>
+          <li><div><b>350</b><br><small>Nov 4, 2026</small></div><span class="gap">135 days later</span></li>
+          <li><div><b>400</b><br><small>Nov 24, 2026</small></div><span class="gap">20 days later</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AUTOMATIONS -->
+<section id="automations">
+  <div class="wrap">
+    <h2>Automations</h2>
+    <p class="lead">The site now updates from live data instead of manual edits, so new VAs, profiles and reviews show up without anyone touching WordPress.</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="icon">🌟</div>
+        <h3>VA success stories</h3>
+        <p>Onboarded VAs flow into the VA Stories section of the Testimonials and Career pages automatically.</p>
+      </div>
+      <div class="card">
+        <div class="icon">👤</div>
+        <h3>Select VA profiles</h3>
+        <p>VA profiles offered to clients refresh every 12 hours (previously daily). The list is split into Onboarding and Onboarded, and the photo scroller shuffles on each visit.</p>
+      </div>
+      <div class="card">
+        <div class="icon">💬</div>
+        <h3>Live testimonials</h3>
+        <p>Client reviews and VA testimonials update from a Google Sheet backend, so new feedback goes live without a page edit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="wrap">
+    <h2>Month by month</h2>
+    <p class="lead">Every change shipped in 2026. Filter by type to see one kind of work at a time.</p>
+
+    <div class="filters" id="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="launch">Launches</button>
+      <button data-f="seo">SEO</button>
+      <button data-f="security">Security</button>
+      <button data-f="auto">Automation</button>
+      <button data-f="savings">Savings</button>
+    </div>
+
+    <div class="timeline">
+      <div class="month">
+        <h4>January</h4>
+        <div class="theme">Security & foundations</div>
+        <ul>
+          <li data-t="security">Admin 2FA added<span class="tag t-security">Security</span></li>
+          <li data-t="security">Wordfence installed in learning mode (64%), already blocking some networks<span class="tag t-security">Security</span></li>
+          <li>Footer shows the current year automatically and has social icons</li>
+          <li>Scheduling link opens in a new tab</li>
+          <li>Mailer set up with Brevo SMTP on the LSH domain</li>
+          <li data-t="savings">Free List and 20-Day Free Trial pages connected to ActiveCampaign, ready to turn off ClickFunnels<span class="tag t-savings">Savings</span></li>
+          <li data-t="seo">Duplicate Services content flagged as an SEO problem<span class="tag t-seo">SEO</span></li>
+          <li>BBB logo linked to the BBB profile</li>
+        </ul>
+      </div>
+
+      <div class="month">
+        <h4>February</h4>
+        <div class="theme">SEO & content</div>
+        <ul>
+          <li>404 page built</li>
+          <li data-t="seo">Analytics data retention raised to 14 months<span class="tag t-seo">SEO</span></li>
+          <li>Newsletter form taken out of the footer for now</li>
+          <li>Google reviews updated</li>
+          <li data-t="auto">Chatbot test page set up (free tier, 100 credits)<span class="tag t-auto">Automation</span></li>
+          <li data-t="seo">Tag Manager added<span class="tag t-seo">SEO</span></li>
+          <li data-t="security">Plugin updates and malware scan<span class="tag t-security">Security</span></li>
+          <li data-t="seo">Old www/WordPress URLs still indexed by Google now redirect<span class="tag t-seo">SEO</span></li>
+          <li data-t="savings">Yoast ($89.10) replaced by RankMath, free through Amakro<span class="tag t-savings">Savings</span></li>
+        </ul>
+      </div>
+
+      <div class="month">
+        <h4>March</h4>
+        <div class="theme">Homepage content</div>
+        <ul>
+          <li data-t="seo">Homepage keywords redone from top Search Console queries<span class="tag t-seo">SEO</span></li>
+          <li>New homepage sections: NDA-protected, BBB-accredited, "Legal Virtual Assistant" definition, VA services by practice type, trust metrics, 2025 client metrics (CES, CSAT, NPS)</li>
+          <li>"About Us" became "Who We Are" with updated core values</li>
+          <li>Updated logo provided</li>
+        </ul>
+      </div>
+
+      <div class="month">
+        <h4>April</h4>
+        <div class="theme">New homepage draft</div>
+        <ul>
+          <li>Draft of the new homepage published (/new-homepage)</li>
+          <li data-t="auto">VA photo scroller shuffles on each refresh<span class="tag t-auto">Automation</span></li>
+          <li data-t="auto">VA profiles refresh every 12 hours instead of daily<span class="tag t-auto">Automation</span></li>
+          <li data-t="seo">Table converted from image to text<span class="tag t-seo">SEO</span></li>
+          <li>"What Makes Us Unique" became "Why Law Firms Choose Us"</li>
+          <li data-t="auto">Homepage FAQ pulls the first 5 FAQs<span class="tag t-auto">Automation</span></li>
+          <li>Docgen and Careers pages updated; logo submitted for the buyout section</li>
+        </ul>
+      </div>
+
+      <div class="month launch">
+        <h4>May <small>New homepage live 5/19</small></h4>
+        <div class="theme">Launch</div>
+        <ul>
+          <li data-t="launch">New Homepage and Who We Are approved to launch (5/19)<span class="tag t-launch">Launch</span></li>
+          <li data-t="launch">8 practice-area service pages built: PI, Mass Tort, Business, Real Estate, Employment, Criminal Defense, Estate Planning/Probate, Family<span class="tag t-launch">Launch</span></li>
+          <li data-t="seo">Google Analytics tracking started 5/19<span class="tag t-seo">SEO</span></li>
+          <li>Figma template made for inner pages</li>
+          <li>Copy adjustments: EOS, attorney-owned, vision and mission</li>
+          <li data-t="seo">Google Search impact hit 250 (5/23)<span class="tag t-seo">SEO</span></li>
+        </ul>
+      </div>
+
+      <div class="month launch">
+        <h4>June <small>Contact Us & Who We Are live 6/23</small></h4>
+        <div class="theme">Launch</div>
+        <ul>
+          <li data-t="launch">New Contact Us built and approved; Contact Us and Who We Are live with redirects (6/23)<span class="tag t-launch">Launch</span></li>
+          <li data-t="launch">Services hub page done (/services/)<span class="tag t-launch">Launch</span></li>
+          <li data-t="seo">Focus keywords updated<span class="tag t-seo">SEO</span></li>
+          <li data-t="auto">Select VA Profile dropdown split into Onboarding and Onboarded<span class="tag t-auto">Automation</span></li>
+          <li data-t="seo">Default social share image added<span class="tag t-seo">SEO</span></li>
+          <li>New FAQs and Privacy Policy pages built (for review)</li>
+          <li>Gwen's rearrangement and copy feedback applied</li>
+          <li data-t="seo">Google Search impact hit 300 (6/22)<span class="tag t-seo">SEO</span></li>
+        </ul>
+      </div>
+
+      <div class="month">
+        <h4>July</h4>
+        <div class="theme">Page build-out</div>
+        <ul>
+          <li>Referral, Career, Tools & Applications (now its own page) and How to Get Started pages built (for review)</li>
+          <li data-t="seo">Blog URLs redirected so breadcrumbs work<span class="tag t-seo">SEO</span></li>
+          <li data-t="seo">New social share image<span class="tag t-seo">SEO</span></li>
+          <li>14 Business Operations service pages built, with mobile table fixes</li>
+          <li data-t="auto">Plan drafted for client testimonials and VA success stories<span class="tag t-auto">Automation</span></li>
+        </ul>
+      </div>
+
+      <div class="month launch">
+        <h4>August <small>Business Operations live 8/25</small></h4>
+        <div class="theme">Launch</div>
+        <ul>
+          <li data-t="launch">14 Business Operations service pages approved, launched and linked (8/25)<span class="tag t-launch">Launch</span></li>
+          <li data-t="auto">Testimonials archive built with client reviews and VA testimonials; Google Sheet backend planned<span class="tag t-auto">Automation</span></li>
+          <li>Career page now includes success stories</li>
+          <li>VA profile photo stays in place while scrolling</li>
+          <li data-t="auto">Tawk.to AI agent set up for testing<span class="tag t-auto">Automation</span></li>
+        </ul>
+      </div>
+
+      <div class="month launch">
+        <h4>September <small>Testimonials & Career live 9/11</small></h4>
+        <div class="theme">Launch</div>
+        <ul>
+          <li data-t="launch">Testimonials and Career pages live (9/11)<span class="tag t-launch">Launch</span></li>
+          <li>HR booking subdomain set up</li>
+          <li data-t="seo">/docgen renamed to /custom-automation (9/30)<span class="tag t-seo">SEO</span></li>
+          <li>Testimonial sections renamed (VA Testimonials → VAs Stories, etc.) and background added</li>
+          <li data-t="auto">Select VA Profile updated<span class="tag t-auto">Automation</span></li>
+        </ul>
+      </div>
+
+      <div class="month">
+        <h4>October</h4>
+        <div class="theme">Review</div>
+        <ul>
+          <li data-t="auto">Onboarding VA profiles updated<span class="tag t-auto">Automation</span></li>
+          <li data-t="seo">Traffic review: the US brings the most visits, and Singapore is growing<span class="tag t-seo">SEO</span></li>
+        </ul>
+      </div>
+
+      <div class="month">
+        <h4>November</h4>
+        <div class="theme">SEO optimization</div>
+        <ul>
+          <li data-t="seo">Page-by-page SEO optimization started (content changes pending approval)<span class="tag t-seo">SEO</span></li>
+          <li>List of pages to update shared in a separate doc</li>
+          <li data-t="seo">Google Search impact hit 350 (11/4) and 400 (11/24)<span class="tag t-seo">SEO</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LSH EMAILS -->
+<div class="wrap"><div class="divider"></div></div>
+
+<div class="chapter" id="emails">
+  <div class="wrap">
+    <div class="num">02</div>
+    <h2 class="ch">LSH Emails</h2>
+    <p>Every LSH VA and shared inbox now carries the same branded, compliant signature, deployed by script instead of by hand.</p>
+  </div>
+</div>
+
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="grid3">
+      <div class="card">
+        <div class="icon">✉️</div>
+        <h3>New-hire signatures, automated</h3>
+        <p>The LSH Signatures automation now sets up Gmail signatures for new hires straight from the VA sheet.</p>
+        <div class="menu-mock">
+          <div>LSH Tools</div>
+          <div>Update VA signatures</div>
+          <div>Create trainee folders</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="icon">🔒</div>
+        <h3>Confidentiality notice everywhere</h3>
+        <p>The Confidentiality &amp; Data Destruction Notice is now in every LSH VA signature and shared-inbox signature, with clickable phone numbers.</p>
+      </div>
+      <div class="card">
+        <div class="icon">📮</div>
+        <h3>Main inbox signatures</h3>
+        <p>A dedicated LSH Email script now manages signatures for our main company emails.</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:16px;border-left:4px solid var(--gold);display:flex;gap:18px;align-items:flex-start">
+      <div class="icon" style="flex:none">📁</div>
+      <div>
+        <h3 style="margin-top:0">One-click trainee folders for HR</h3>
+        <p>HR has a trigger that creates a folder for every trainee in a batch, then fills it with that trainee's own docs, sheets and trackers. It runs from the same LSH Tools menu as the signature update, so setting up a new batch takes one click instead of building each folder by hand.</p>
+        <div class="people" style="margin-top:12px">
+          <span class="av"><i>📂</i>Trainee folder</span>
+          <span class="av"><i>📄</i>Docs</span>
+          <span class="av"><i>📊</i>Sheets</span>
+          <span class="av"><i>✅</i>Trackers</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Month by month</h2>
+    <p class="lead">Email and signature work shipped in 2026.</p>
+    <div class="timeline">
+      <div class="month">
+        <h4>August</h4>
+        <div class="theme">Automation</div>
+        <ul>
+          <li>Updated the LSH Signatures automation for new hires<span class="tag t-auto">Automation</span></li>
+        </ul>
+      </div>
+      <div class="month launch">
+        <h4>October <small>Notice rolled out to all signatures</small></h4>
+        <div class="theme">Launch</div>
+        <ul>
+          <li>Confidentiality &amp; Data Destruction Notice rolled out in every LSH VA signature and shared-inbox signature<span class="tag t-launch">Launch</span></li>
+          <li>Phone numbers made clickable and the signature script cleaned up</li>
+          <li>Team notified to switch to "My signature" in Gmail</li>
+          <li>Built an LSH Email script for our main emails<span class="tag t-auto">Automation</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ZOOM PHONE -->
+<div class="wrap"><div class="divider"></div></div>
+
+<div class="chapter" id="zoom">
+  <div class="wrap">
+    <div class="num">03</div>
+    <h2 class="ch">Zoom Phone</h2>
+    <p>We moved LSH's phone system from Line2 to Zoom Phone: numbers ported, calls routed, and SMS brought into compliance in four months.</p>
+  </div>
+</div>
+
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="migrate">
+      <div class="sys old">
+        <div class="ph"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div><div class="nm">Line2</div><div class="st">Softphone · retired</div></div>
+      </div>
+      <div class="arrow">
+        <svg width="54" height="24" viewBox="0 0 54 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h46M40 4l8 8-8 8"/></svg>
+        PORTED
+      </div>
+      <div class="sys new">
+        <div class="ph"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 1 1 0 9z"/><path d="M10 13.5l2 2 4-4"/></svg></div>
+        <div><div class="nm">Zoom Phone</div><div class="st">Voice + SMS · live</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Migration journey</h2>
+    <p class="lead">From kickoff to a compliant SMS campaign, August to November.</p>
+    <div class="stepper">
+      <div class="stp"><div class="b">1</div><div class="m">August</div><h4>Migration started</h4><p>Began moving Zoom Phone over from Line2.</p></div>
+      <div class="stp"><div class="b">2</div><div class="m">September</div><h4>Vendor prep</h4><p>Prepared for vendor meetings on number porting, cutover and features.</p></div>
+      <div class="stp"><div class="b">3</div><div class="m">October</div><h4>Porting complete</h4><p>Finished porting to Zoom and updated the website for the 10DLC SMS campaign.</p></div>
+      <div class="stp"><div class="b">✓</div><div class="m">November</div><h4>SMS compliant</h4><p>Brought the 10DLC SMS campaign into compliance and tested OTP and SMS features.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What's live now</h2>
+    <p class="lead">Everything that runs on Zoom Phone today.</p>
+    <div class="grid4">
+      <div class="card"><div class="icon">📞</div><h3>Numbers ported</h3><p>Main LSH line plus direct lines for Sanders, Gerrie and the Assistant.</p></div>
+      <div class="card"><div class="icon">🔀</div><h3>Call routing</h3><p>Unanswered calls to the main number roll over to the direct lines.</p></div>
+      <div class="card"><div class="icon">💬</div><h3>Compliant SMS</h3><p>10DLC SMS campaign brought into compliance, with the website updated to match.</p></div>
+      <div class="card"><div class="icon">🔐</div><h3>OTP tested</h3><p>One-time passcodes and SMS features tested end to end.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HR CALENDAR -->
+<div class="wrap"><div class="divider"></div></div>
+
+<div class="chapter" id="hr">
+  <div class="wrap">
+    <div class="num">04</div>
+    <h2 class="ch">HR Calendar</h2>
+    <p>Applicants now book their own HR interviews on an LSH-branded page. Each booking goes straight into the interviewer's Google Calendar, and confirmation emails go out automatically.</p>
+  </div>
+</div>
+
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="linkcard">
+      <div>
+        <div class="u">hrbooking.legalsupporthelp.com</div>
+        <div class="d">"Book a Meeting" · interview scheduling with the LSH HR team · live since September</div>
+      </div>
+      <a href="https://hrbooking.legalsupporthelp.com/" target="_blank" rel="noopener">Open booking page ›</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Built in-house instead of buying Calendly</h2>
+    <p class="lead">Rather than paying for Calendly, we built our own dedicated HR Calendar that we can customize however we need.</p>
+    <div class="grid2">
+      <div class="card">
+        <table>
+          <thead><tr><th>Option</th><th class="num">Monthly</th><th class="num">Yearly</th></tr></thead>
+          <tbody>
+            <tr><td>Calendly</td><td class="num">$10</td><td class="num">$120</td></tr>
+            <tr><td>LSH HR Calendar (in-house)</td><td class="num">$0</td><td class="num">$0</td></tr>
+            <tr class="total"><td>Saved</td><td class="num">$10 / mo</td><td class="num">$120 / yr</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <div class="icon">🛠️</div>
+        <h3>Fully customizable</h3>
+        <p>Because we own it, we control the branding, the booking steps, each interviewer's hours, and how it connects to Google Calendar and email, with no subscription limits.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How booking works</h2>
+    <p class="lead">A simple four-step flow, built on our own subdomain.</p>
+    <div class="flow">
+      <div class="fstep"><div class="n">1</div><h4>Interviewer</h4><p>Pick who you're meeting from the HR team.</p></div>
+      <div class="fstep"><div class="n">2</div><h4>Date</h4><p>The calendar shows only that interviewer's open days.</p></div>
+      <div class="fstep"><div class="n">3</div><h4>Time</h4><p>Choose an available slot, shown in US Eastern time.</p></div>
+      <div class="fstep"><div class="n">4</div><h4>Details</h4><p>Enter your details to confirm the interview.</p></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card" style="border-left:4px solid var(--gold)">
+        <div class="icon">📅</div>
+        <h3>Auto-booked in Google Calendar</h3>
+        <p>Every confirmed interview is added automatically to the chosen interviewer's own Google Calendar, so no one has to copy bookings over by hand.</p>
+      </div>
+      <div class="card" style="border-left:4px solid var(--gold)">
+        <div class="icon">📧</div>
+        <h3>Automatic email confirmations</h3>
+        <p>Confirmation emails go out automatically to the recipients as soon as a slot is booked.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="grid2">
+      <div class="card">
+        <div class="icon">👥</div>
+        <h3>Four HR interviewers</h3>
+        <p>Each interviewer keeps their own hours, and applicants see live availability for the person they choose.</p>
+        <div class="people">
+          <span class="av"><i>B</i>Billy</span>
+          <span class="av"><i>C</i>Carlos</span>
+          <span class="av"><i>I</i>Irish</span>
+          <span class="av"><i>J</i>Jovi</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Milestones</h3>
+        <ul class="steps">
+          <li><div><b style="font-size:16px">Calendly replaced, $0 cost</b><br><small>Saves $10 a month ($120 a year)</small></div><span class="gap">Savings</span></li>
+          <li><div><b style="font-size:16px">HR booking subdomain set up</b><br><small>hrbooking.legalsupporthelp.com</small></div><span class="gap">September</span></li>
+          <li><div><b style="font-size:16px">Per-interviewer availability</b><br><small>Billy, Carlos, Irish and Jovi, each on their own hours</small></div><span class="gap">Live</span></li>
+          <li><div><b style="font-size:16px">Auto Google Calendar booking</b><br><small>Interviews land in each interviewer's own calendar</small></div><span class="gap">Live</span></li>
+          <li><div><b style="font-size:16px">Automatic emails</b><br><small>Confirmations sent to recipients on booking</small></div><span class="gap">Live</span></li>
+          <li><div><b style="font-size:16px">One time zone for everyone</b><br><small>All slots shown in US Eastern (EST/EDT)</small></div><span class="gap">Live</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Legal Support Help · 2026 Year in Review · Prepared by Nicson Ocol
+  </div>
+</footer>
+
+<script>
+  document.getElementById('filters').addEventListener('click', function(e){
+    var b = e.target.closest('button'); if(!b) return;
+    this.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    var f = b.dataset.f;
+    document.querySelectorAll('#timeline .month').forEach(function(m){
+      var shown = 0;
+      m.querySelectorAll('li').forEach(function(li){
+        var ok = f === 'all' || li.dataset.t === f;
+        li.classList.toggle('hidden', !ok);
+        if(ok) shown++;
+      });
+      m.classList.toggle('hidden', shown === 0);
+    });
+  });
+</script>
+</body>
+</html>
