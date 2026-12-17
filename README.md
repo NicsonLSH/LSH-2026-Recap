@@ -14,7 +14,7 @@ Year-in-review recap of 2026, organized by area:
 
 ## Highlights
 ### Website
-- **$4,253.10/yr** net savings (Ahrefs turned off; ClickFunnels replaced by ActiveCampaign; Yoast replaced by RankMath, included by Amakro)
+- **$2,453.10/yr** net savings: $4,253.10 in tool savings (Ahrefs turned off; ClickFunnels replaced by ActiveCampaign; Yoast replaced by RankMath, included by Amakro) minus $1,800/yr ($150/mo) to Amakro for website changes and SEO
 - **Google Search impact doubled**, from 200 to 400 (milestones on 5/23, 6/22, 11/4 and 11/24/2026)
 - **22 new service pages** (8 practice areas + 14 business operations)
 - **Live automations** for VA success stories, Select VA profiles and testimonials
